@@ -11,6 +11,13 @@
 
 > Pause. New rule: next person to type 'actually' hosts dinner for everyone, no takeout, and explains this thread to Grandma in person.
 
+## Why it works
+
+It never takes a side; it changes the price of continuing. The next
+"actually" now costs a home-cooked dinner for everyone — no takeout
+escape hatch — plus explaining the whole thread to Grandma in
+person, which makes winning suddenly dearer than dropping it.
+
 ## Run it
 
 ```sh
@@ -18,8 +25,10 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-The program writes the entry above, exactly as shown, to `/output/entry.txt`
-(133 characters; gate limit 280).
+The program validates the entry against the bounty gate (one line,
+22 of 25 words, 133 of 280 characters), writes it exactly as shown
+to `/output/entry.txt`, then reads the file back and compares it
+byte for byte before exiting.
 
 ---
 
